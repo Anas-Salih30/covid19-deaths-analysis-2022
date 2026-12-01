@@ -71,3 +71,39 @@ South Africa recorded a considerably higher annual average of reported weekly CO
 ## Next Investigation
 
 Further investigation could explore whether differences in reported COVID-19 death rates are related to differences in reporting practices, healthcare systems, vaccination coverage, or the timing of COVID-19 waves across the four countries.
+
+## Measure Selection
+
+I selected **weekly reported COVID-19 deaths per million people** as the main measure for this analysis.
+
+This measure allows comparisons between countries with different population sizes by expressing reported deaths per million people. It also helps examine changes in reported COVID-19 deaths over time.
+
+However, this measure reflects reported deaths and may not represent all COVID-19 deaths that occurred in each country.
+
+## Data Source
+
+The data were obtained from Our World in Data.
+
+Source: https://ourworldindata.org/covid-deaths
+
+The original data extract used in this project is included in this repository.
+
+## Limitations
+
+This analysis uses reported COVID-19 deaths. Some COVID-19 deaths may not have been reported.
+
+The four countries may have different ways of recording and reporting deaths. They may also have different levels of testing.
+
+Therefore, the differences in the data may not show the true differences in COVID-19 deaths between the countries.
+
+The results should be understood as reported deaths, not all actual COVID-19 deaths.
+
+## Recommendation
+
+I recommend publishing both the annual country comparison and the monthly trend chart.
+
+The annual comparison shows the differences between the four countries, while the monthly chart shows how reported deaths changed during 2022.
+
+South Africa had the highest annual average (3.60 deaths per million people per week). However, readers should remember that countries may report deaths differently.
+
+Both charts can help readers understand the data better.
